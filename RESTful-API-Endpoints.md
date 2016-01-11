@@ -27,7 +27,7 @@ Welcome to the pithypersimmon wiki!
 
 ### Event Schema
 
-{
+    {
 	description: String, //A description of the Event
 	title: String,		 //The Events Title
 	time: Date,			 //Time of event 
@@ -38,6 +38,6 @@ Welcome to the pithypersimmon wiki!
 	state: String,		 //Event's State
 	zip: Number,		 //Event's Zip code
 	host: String		 //Name of the user hosting the event
-}
+    }
 
 
