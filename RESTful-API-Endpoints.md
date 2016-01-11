@@ -15,14 +15,15 @@ Welcome to the pithypersimmon wiki!
 # Schema's
 
 ### User Schema
-{
-  IdToken: Number,
-  name: String,
-  imageUrl: String,
-  email: String,
-  events : Array,
-  hostedEvents: Array
-}
+
+    {
+      IdToken: Number,
+      name: String,
+      imageUrl: String,
+      email: String,
+      events : Array,
+      hostedEvents: Array
+    }
 
 ### Event Schema
 
